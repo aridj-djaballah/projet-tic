@@ -1,0 +1,481 @@
+\documentclass[a4paper, 11pt]{article}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[table]{xcolor}
+\usepackage[margin=0pt, paper=a4paper]{geometry}
+\usepackage{eso-pic}
+
+\definecolor{wordNavy}{HTML}{1B365D}
+\definecolor{wordGold}{HTML}{C59B27}
+\definecolor{wordSlate}{HTML}{2F3E46}
+\definecolor{wordRowAlt}{HTML}{F2F5F9}
+\definecolor{wordBorder}{HTML}{CBD5E1}
+
+\begin{document}
+    \thispagestyle{empty}
+    \AddToShipoutPictureBG*{%
+    \AtPageLowerLeft{%
+    \includegraphics[width=\paperwidth, height=\paperheight]{cover.png}%
+    }%
+    }
+    
+     \AtPageLowerLeft{%
+     \includegraphics[width=\paperwidth,height=\paperheight]{front.png.png}%
+}%
+
+
+\clearpage
+
+\AddToShipoutPictureBG{%
+  \AtPageLowerLeft{%
+     \includegraphics[width=\paperwidth, height=\paperheight]{template.png}%
+  }%
+}
+\newgeometry{margin=2.5cm}
+\thispagestyle{plain}
+
+\vspace*{\fill}
+\begin{center}
+    {\color{wordNavy}\Huge\textbf{Final Project}}\\[0.4cm]
+    {\color{wordGold}\Large\textbf{TIC Project}}\\[1.1cm]
+    {\color{wordSlate}\Large
+\textbf{University:}   USTHB Bab Ezzouar\\[0.2cm]
+\textbf{Supervision:} BOUCHEKIR.R \\[0.2cm]
+\textbf{Academic year:} 2026/2027
+}\\[0.9cm]
+ {\color{wordNavy}\large\textbf{Prepared by:}}\\[0.3cm]
+  \begin{minipage}{0.7\textwidth}
+    \centering
+    \color{wordSlate}\large
+    \begin{itemize}
+      \item BAKIR Anahid Mimoza Zoubeyda
+      \item DJABALLAH Aridj
+      \item TOUKA Sara
+    \end{itemize}
+  \end{minipage}
+\end{center}
+\vspace*{\fill}
+
+
+    
+
+\clearpage
+ \vspace*{\fill}
+\begin{center}
+  {\color{wordNavy}\Huge\textbf{Table of Contents}}\\[0.6cm]
+  \begin{minipage}{0.45\textwidth}
+    \large
+    \begin{enumerate}
+      \item \Large\textbf{\color{wordGold}Introduction}
+      \item \textbf{\color{wordGold}History of ICT}
+      \item \textbf{\color{wordGold}Network and Security}
+      \item \textbf{\color{wordGold}Google Tools}
+      \item \textbf{\color{wordGold}Microsoft Tools}
+      \item \textbf{\color{wordGold}Git and GitHub}
+      \item \textbf{\color{wordGold}Conclusion}
+    \end{enumerate}
+  \end{minipage}
+\end{center}
+\vspace*{\fill}
+
+
+\clearpage 
+% 1. Introduction
+\section{\color{wordNavy}Introduction}
+\paragraph{}
+{\color{wordSlate}\large
+Information and communication technology (ICT) refers to the collection of technologies, tools, systems, and processes used to create, process, store, retrieve, and exchange information through digital devices and communication networks, with the aim of facilitating human activities and improving the efficiency of information management and communication. ICT is not merely a collection of technological tools; it is an interconnected technological ecosystem that increasingly participates in human activities through information processing, communication, automation, and intelligent decision-making.
+}
+
+\subsection{\color{wordGold}The importance of ICT}
+\begin{itemize}
+  \item Facilitating Communication: Enabling communication between individuals and organizations across distance
+  \item Access to Information: Providing rapid access to information and knowledge
+  \item Improving Productivity: Increasing work efficency and reducing time and effort.
+  \item Supporting Education: Advancing education and remote learning.
+  \item Scientific Development: Supporting scientific research, data analysis and simulation.
+  \item Economic Growth: Contributing to economic growth and business development.
+  \item Global Connectivity: Connecting communities and organizations globally.
+  \item Decision Support: Assisting individuals and organizations in making better decisions through the use of data.
+\end{itemize}
+
+\subsection{\color{wordGold}Objectives of ICT}
+\paragraph{}
+{\color{wordSlate}
+The main objectives of ICT are to process, store, retrieve, and exchange information efficiently. It also aims to automate tasks, optimize resources, integrate different technological systems, support innovation, and improve decision-making processes. Through these objectives, ICT contributes to the development of modern societies and the transformation of human activities.
+}
+
+\subsection{\color{wordGold}The Role of ICT in Scientific Development}
+\paragraph{}
+{\color{wordSlate}
+Information and Communication Technology plays a fundamental role in the development of various scientific disciplines. In medicine, it supports medical imaging, digital health records, and telemedicine. In physics and astronomy, it enables complex simulations, experimental data processing, and the study of distant celestial objects. In mathematics, it facilitates advanced calculations and mathematical modeling. ICT also contributes to telecommunications, economics, military information systems, geology, environmental monitoring, and climate science. Through data collection, processing, analysis, and communication, it allows researchers to investigate complex phenomena, improve scientific accuracy, and collaborate across geographical boundaries.
+}
+\clearpage
+
+\begin{figure}[htbp]
+  \centering
+  \fcolorbox{wordBorder}{white}{\includegraphics[scale=0.38]{PIC.png}}
+  \caption{\color{wordNavy}\textbf{ICT ecosystem.}}
+\end{figure}
+
+% 2. History of ICT
+\section{\color{wordNavy}History of ICT}
+\subsection{\color{wordGold}Historical Background: The Origins of Computing}
+\paragraph{}
+{\color{wordSlate}
+When discussing the history of Information and Communication Technology, it is common to begin with the invention of electronic computers. However, the origins of computing extend far beyond modern technological devices.
+}
+\clearpage
+\paragraph{}
+{\color{wordSlate}
+Long before computers became part of everyday life, humans were already developing methods to organize information, perform calculations, and solve complex problems. These early practices gradually evolved into mathematical procedures, algorithms, and mechanical calculating devices.
+}
+\paragraph{}
+{\color{wordSlate}
+Therefore, understanding the history of ICT requires looking beyond the machines themselves and exploring the development of the ideas and methods that made modern computing possible.
+}
+\subsection{\color{wordGold}The Origins of Computational Thinking}
+\paragraph{}
+{\color{wordSlate}
+One of the most important intellectual foundations of computing is Computational Thinking. It refers to an approach to problem-solving based on logical reasoning, abstraction, decomposition, and the development of systematic procedures.
+}
+\paragraph{}
+{\color{wordSlate}
+Although the term became widely recognized in modern computer science, the underlying practices existed long before electronic computers. Ancient civilizations already used organized mathematical procedures to solve practical and theoretical problems.
+}
+\paragraph{}
+{\color{wordSlate}
+This historical perspective reveals that the development of computing was not only a technological process, but also a long evolution of human reasoning and problem-solving.
+}
+\subsection{\color{wordGold}The Expansion of Computing into Scientific Research}
+\paragraph{}
+{\color{wordSlate}
+As computing technology advanced, its applications gradually expanded beyond mathematical calculations and traditional computer science.
+}
+\paragraph{}
+{\color{wordSlate}
+During the second half of the twentieth century, scientists increasingly began using computers to process experimental data, simulate theoretical models, and investigate complex phenomena.
+}
+\paragraph{}
+{\color{wordSlate}
+This development introduced a new dimension to scientific research. Computing was no longer simply a technical instrument used to perform calculations; it became an essential approach to exploring scientific questions and developing new knowledge.
+}
+\paragraph{}
+{\color{wordSlate}
+Consequently, computational methods became integrated into numerous scientific disciplines, contributing to the emergence of fields such as Computational Physics, Computational Biology, and Computational Chemistry.
+}
+\paragraph{}
+{\color{wordSlate}
+This transformation established computing as an important foundation of modern scientific research, alongside theoretical and experimental approaches.
+}
+\clearpage
+
+\begin{figure}[htbp]
+  \centering
+  \fcolorbox{wordBorder}{white}{\includegraphics[scale=0.27]{PIC2.png}}
+  \caption{\color{wordNavy}\textbf{Origins and Evolution of Computing.}}
+\end{figure}
+
+% 3. Networks and Security
+\section{\color{wordNavy}Networks and Security}
+\subsection{\color{wordGold}FUNDAMENTALS OF COMPUTER NETWORKS}
+\paragraph{}
+{\color{wordSlate}
+\paragraph{}
+  1.	FUNDAMENTALS OF COMPUTER NETWORKS: Computer networks area among the most important foundations of modern information  technology They allow computers smartphones servers and other digital devices to communicate and exchange information A computer network can be defined as a group of interconnected devices that share data resources and services through communication channels Networks play an essential role in modern society They support communication education scientific research business activities and access to digital services The Internet for example is the largest global network connecting millions of networks and billions of devices around the world.
+  \paragraph{}
+    2.	Types of Computer Networks: Computer networks can be classified according to their geographical coverage and purpose The most common types include LAN Local Area Network A network that connects devices within a limited geographical area such as a home laboratory school or university MAN Metropolitan Area Network A network that covers a larger geographical area usually a city or a large urban region WAN Wide Area Network A network that connects devices and smaller networks over large geographical distances The Internet is the most familiar example Basic Network Components A computer network depends on several hardware and software components that work together to ensure communication Router A device that forwards data between different networks Switch A device that connects multiple devices within a local network and forwards data to the appropriate destination Server A computer or system that provides services resources or information to other devices Network Interface Card NIC A hardware component that enables a device to connect to a network Transmission Media The physical or wireless channels through which information travels such as optical fiber copper cables and radio waves These components form the infrastructure that makes digital communication possible.
+   \paragraph{} 
+3.	DATA REPRESENTATION AND TRANSMISSION: Before information can be processed or transmitted by a computer it must be represented in a form that digital systems can understand Computers fundamentally operate using binary digits known as bits which have only two possible values 0 and 1 Different types of information including text images audio and video are converted into digital representations through encoding techniques This process creates a common basis for storing processing and exchanging information between computer systems Information Encoding Encoding is the process of transforming information from one representation into another according to a defined set of rules It allows computers to represent different kinds of data in a structured and recognizable format ASCII A character encoding standard that represents letters numbers and symbols using numerical values Unicode A universal character standard designed to represent characters from different languages and writing systems Binary Representation The use of sequences of zeros and ones to represent digital information Data Transmission Data transmission refers to the process of transferring digital information from one device to another through a communication channel This process involves converting information into signals that can travel through wired or wireless media Data can be transmitted through different technologies including Wired Transmission Uses physical cables such as twisted pair cables coaxial cables and optical fiber Wireless Transmission Uses electromagnetic waves to transmit information without physical cables as in Wi Fi and mobile communication networks Transmission quality depends on several factors including bandwidth transmission speed latency and signal interference Efficient communication requires reliable transmission methods and appropriate network technologies . Therefore information encoding and data transmission are closely connected Encoding determines how information is represented while transmission technologies make it possible to transport that information between distant systems.
+\paragraph{}
+4.	NETWORK ARCHITECTURE AND COMMUNICATION PROTOCOLS Network architecture describes the organization of a computer network including its components communication methods and the relationships between connected devices A well designed architecture ensures efficient communication resource sharing reliability and scalability Network Topologies Network topology refers to the physical or logical arrangement of devices and connections within a network Several common topologies are used in computer networking Bus Topology All devices share a common communication cable Star Topology All devices connect to a central device such as a switch Ring Topology Devices are connected in a circular structure Mesh Topology Devices are connected through multiple communication paths improving network redundancy Tree Topology Devices are organized in a hierarchical structure that combines several network segments Each topology has advantages and limitations in terms of cost performance reliability and maintenance The choice depends on the requirements and size of the network Communication Protocols Communication protocols are standardized rules that determine how devices exchange information over a network They define how data is formatted transmitted received and interpreted TCP Transmission Control Protocol Provides reliable data transmission by organizing information into segments and managing delivery IP Internet Protocol Handles addressing and routing allowing data packets to travel between networks HTTP Hypertext Transfer Protocol Enables communication between web browsers and web servers HTTPS A secure version of HTTP that uses encryption to protect communication DNS Domain Name System Translates human readable domain names into IP addresses The OSI and TCP IP Models Network communication is often explained through layered models that divide complex communication processes into smaller and more manageable functions The OSI Open Systems Interconnection model contains seven layers Physical Layer Data Link Layer Network Layer Transport Layer Session Layer Presentation Layer Application Layer The TCP IP model is another important framework used to describe Internet communication It groups networking functions into four main layers Network Access Internet Transport and Application These models help explain how information moves from an application on one device to another application on a different device.
+\paragraph{}
+5.	CYBERSECURITY AND INFORMATION PROTECTION As computer networks become increasingly important protecting information and digital systems has become a major challenge Cybersecurity refers to the technologies practices and policies used to protect computers networks applications and data against unauthorized access damage and digital threats The main objective of cybersecurity is to ensure that information remains protected throughout its lifecycle whether it is stored processed or transmitted The Three Fundamental Principles of Information Security Information security is commonly based on three essential principles known as the CIA Triad Confidentiality Ensures that information is accessible only to authorized individuals or systems Integrity Ensures that information remains accurate complete and protected against unauthorized modification Availability Ensures that information and services remain accessible to authorized users when needed These principles provide a fundamental framework for designing and evaluating information security systems Common Cybersecurity Threats Digital systems may face different types of threats that attempt to compromise their security Malware Malicious software designed to damage systems disrupt operations or gain unauthorized access Phishing : A form of social engineering in which attackers attempt to deceive users into revealing sensitive information Ransomware Malicious software that prevents access to data or systems and demands payment to restore access Denial of Service DoS An attack that attempts to make a digital service unavailable by overwhelming its resources Unauthorized Access Accessing systems accounts or information without appropriate permission Security Mechanisms and Protection Methods Protecting networks requires a combination of technical measures and responsible user practices Important security mechanisms include Encryption Transforms readable information into an encrypted form that requires an appropriate key for decryption Authentication Verifies the identity of users or devices before granting access Firewalls Monitor and control network traffic according to predefined security rules Access Control Defines which users can access specific resources and what actions they are permitted to perform Antivirus Software Helps detect prevent and remove malicious software Data Backups Maintain additional copies of important information to support recovery after data loss or system failure An effective security strategy combines these mechanisms with regular software updates security awareness and continuous monitoring. 
+\paragraph{}
+6.	APPLICATIONS AND FUTURE PERSPECTIVES Computer networks and information security are essential to almost every modern technological field Their development has transformed the way individuals organizations and institutions communicate exchange information and manage digital resources Applications in Different Fields Education Networks support online learning platforms digital libraries remote collaboration and access to educational resources Medicine Secure networks enable the exchange of medical information remote consultations and communication between healthcare systems Scientific Research Researchers use networks to share datasets access computing resources and collaborate across institutions and countries Business and Economics Networks support electronic commerce financial transactions digital management systems and global communication Space Exploration Communication networks allow spacecraft satellites and ground stations to exchange scientific data and operational information Industry Connected systems support industrial automation remote monitoring and intelligent manufacturing processes Emerging Technologies and Future Challenges The future of computer networks is closely connected to the development of emerging technologies These innovations are expected to increase connectivity improve performance and create new opportunities for digital systems Internet of Things IoT Connects physical objects and devices to networks allowing them to collect and exchange data Artificial Intelligence Supports network management data analysis and the detection of unusual activities that may indicate security threats Cloud Computing Provides access to computing resources storage and software through network based services 5G and Future Communication Networks Improve wireless connectivity communication speed and support for large numbers of connected devices Advanced Cybersecurity Develops new methods for protecting digital infrastructures against increasingly complex threats However these developments also introduce important challenges including data privacy digital dependency cybercrime and the protection of critical infrastructures Addressing these challenges requires continuous research technological innovation and international cooperation
+
+
+CONCLUSION: Computer networks and cybersecurity represent two fundamental pillars of modern information technology Networks make it possible to exchange information across devices and geographical boundaries while security mechanisms protect this information against unauthorized access modification and disruption.
+\paragraph{}
+	Their relationship demonstrates that digital communication is not simply a matter of transferring data but also of ensuring its reliability integrity and confidentiality As technology continues to evolve understanding networks and information security will remain essential for the development of safe efficient and interconnected digital societies
+
+\begin{figure}[htbp]
+  \centering
+  \fcolorbox{wordBorder}{white}{\includegraphics[scale=0.9]{PIC3.png}}
+  \caption{\color{wordNavy}\textbf{Computer Networks and Cybersecurity.}}
+\end{figure}
+
+% 4. Google Tools
+\section{\color{wordNavy}Google Tools}
+
+1. Google Search – Search Engine\\
+Google Search is a search engine that helps users find information on the Internet. It displays different types of results, including websites, images, videos, news, and maps. It makes accessing information faster and easier.
+
+2. Gmail – Email Service\\
+Gmail is an email service that allows users to send and receive electronic messages. It also supports file attachments, contact management, and message organization. It is widely used for personal, academic, and professional communication.
+3. Google Drive – Cloud Storage
+Google Drive is a cloud storage service that allows users to save files online. It provides access to documents, images, and other files from different devices. It also makes sharing and collaborating on files easier.
+
+4. Google Docs – Word Processing\\
+Google Docs is an online word processing tool used to create and edit documents. It allows users to write, format, and share texts. Several people can work on the same document at the same time.
+5. Google Sheets – Spreadsheet Tool
+Google Sheets is an online spreadsheet tool used to organize data in tables. It allows users to perform calculations using formulas and create charts. It is useful for data analysis and collaborative work.
+
+6. Google Slides – Presentation Tool\\
+Google Slides is an online presentation tool that allows users to create digital slideshows. It supports text, images, charts, and videos. It is commonly used for educational and professional presentations.
+
+7. Google Meet – Video Conferencing\\
+Google Meet is a communication service that allows users to organize online meetings and video calls. It supports audio and video communication, making remote learning, teamwork, and professional meetings easier.
+
+8. Google Maps – Mapping and Navigation\\
+Google Maps is a digital mapping service that helps users find locations and explore geographical areas. It provides directions, routes, and distance information. It makes navigation and travel planning easier.
+
+9. Google Photos – Photo Storage and Management\\
+Google Photos is a service used to store, organize, and manage photos and videos. It allows users to search for, access, and share their digital memories. Backup availability depends on account settings and storage space.
+ 
+10. YouTube – Video Sharing Platform\\
+YouTube is an online video-sharing platform that allows users to watch, upload, and share videos. It provides content in different fields, such as education, entertainment 
+
+\noindent How Do Google's Services Work Together?\\[6pt]
+A Student Working on a School Project\\[6pt]
+1.	Google Search: Finding information and references.\\[6pt]
+2.	Gmail: Communicating with teachers and classmates.\\[6pt]
+3.	Google Drive: Storing project files.\\[6pt]
+4.	Google Docs: Writing and editing the research.\\[6pt]
+5.	Google Slides: Creating a presentation.\\[6pt]
+6.	Google Meet: Discussing the project remotely.\\[6pt]
+Conclusion 
+
+Google provides a wide range of digital services that help users search for information, communicate, create documents, store files, and collaborate online. These services make everyday activities, education, and professional work easier and more efficient.
+
+
+\begin{table}[htbp]
+  \centering
+  \renewcommand{\arraystretch}{1.35}
+  \arrayrulecolor{wordBorder}
+  \begin{tabular}{| p{3.1cm} | p{3.2cm} | p{6.2cm} |}
+    \hline
+    \rowcolor{wordNavy}
+    \textbf{\color{white}Service} & \textbf{\color{white}Category} & \textbf{\color{white}Main Function} \\
+    \hline
+    Google search & Search engine & Finding infos, websites, pics, videos, maps \\
+    \hline
+    \rowcolor{wordRowAlt}
+    Gmail & Email service & Sending/receiving emails, managing contacts, attachments \\
+    \hline
+    Google Drive & Cloud storage & Saving, accessing, sharing, collaborating \\
+    \hline
+    \rowcolor{wordRowAlt}
+    Google docs & Word processing & Creating, editing, formatting texts \\
+    \hline
+    Google sheets & Spreadsheet tool & Tables, formulas, charts, analysis \\
+    \hline
+    \rowcolor{wordRowAlt}
+    Google slides & Presentation tool & Digital slideshows \\
+    \hline
+    Google meet & Video conferencing & Online audio/video meetings \\
+    \hline
+    \rowcolor{wordRowAlt}
+    Google maps & Mapping and navigating & Locations, directions, routes, distances \\
+    \hline
+    Google Photos & Photo management & Storing, organizing, sharing \\
+    \hline
+    \rowcolor{wordRowAlt}
+    YouTube & Video sharing platform & Watching, uploading, sharing videos \\
+    \hline
+  \end{tabular}
+  \caption{\color{wordNavy}\textbf{Google main services.}}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \fcolorbox{wordBorder}{white}{\includegraphics[scale=0.27]{PIC4.png}}
+  \caption{\color{wordNavy}\textbf{Google services.}}
+\end{figure}
+
+% 5. Microsoft Tools:
+\section{\color{wordNavy}Microsoft Tools}
+
+Microsoft 365: Applications and Main Features 
+
+                  1. Introduction: Microsoft 365 is a collection of productivity applications and cloud-based services developed by Microsoft. It is designed to help individuals, students, and organizations create documents, manage information, analyze data, communicate, and collaborate efficiently. It provides several applications that can be used on computers, tablets, and smartphones. Some services also allow users to access and edit their files online.
+                  
+                  2. Microsoft Word: Microsoft Word is a word-processing application used to create, edit, format, and print text documents. It is widely used in education, business, and administration. Main Features: - Text formatting: changing fonts, sizes, colors, and styles. - Page layout: adjusting margins, orientation, and page size. - Inserting tables, images, shapes, and charts. - Spelling and grammar checking. - Creating headers, footers, and page numbers. - Collaboration: allowing multiple users to edit and comment on documents. Applications: Word is commonly used to prepare reports, academic papers, letters, resumes, and professional documents. It also supports cloud storage and online collaboration through Microsoft 365.
+                  
+                   3. Microsoft Excel: Microsoft Excel is a spreadsheet application designed to organize, calculate, analyze, and present data. It uses rows, columns, and cells to arrange information in a structured way. Main Features: - Formulas and functions for performing calculations. - Data organization and filtering. - Sorting information and managing large datasets. - Creating charts and graphs. - PivotTables for summarizing and analyzing data. - Conditional formatting to highlight important information. Applications: Excel is used in accounting, statistics, scientific research, financial management, and data analysis. It helps users perform calculations, prepare budgets, create reports, and identify patterns in data.
+                   
+                     4. Microsoft PowerPoint: Microsoft PowerPoint is a presentation application used to communicate information through slides. It combines text, images, diagrams, audio, and video to create visual presentations. Main Features: - Creating and organizing slides. - Adding images, videos, tables, and diagrams. - Applying themes, transitions, and animations. - Using charts to present data visually. - Presenting information through Slide Show mode. - Collaborating and sharing presentations online. Applications: PowerPoint is widely used in education, business meetings, conferences, and training sessions. It helps presenters explain complex ideas in a clear and organized visual format.
+                     
+                      5. Microsoft Outlook: Microsoft Outlook is an email and personal information management application. It allows users to communicate and organize their daily activities. Main Features: - Sending and receiving emails , Managing contacts and email folders, Scheduling meetings and appointments, Organizing tasks and reminders, Managing calendars and invitations. Applications: Outlook is commonly used in professional and educational environments to manage communication, coordinate meetings, and organize schedules. 
+ 
+                   6. Microsoft OneNote: Microsoft OneNote is a digital note-taking application that allows users to collect and organize information in notebooks. Main Features: Creating digital notebooks and sections, Writing and formatting notes, Adding images, audio recordings, and drawings, Organizing information into pages. - Synchronizing notes across devices. Applications: OneNote is useful for students, teachers, and professionals. It can be used to record lessons, organize research, prepare projects, and keep important information in one place.
+                   
+                 7. Microsoft Access: Microsoft Access is a database management application used to create, organize, and manage structured information. Main Features: - Creating and managing databases. - Organizing information into tables. - Building queries to retrieve specific data. - Designing forms for data entry. - Generating reports from stored information. Applications: Access is used in small businesses, educational institutions, and administrative environments to manage records, customer information, inventories, and other structured data. 
+                
+                 8. Microsoft Teams Microsoft Teams is a communication and collaboration platform that supports teamwork and online meetings. Main Features: - Text messaging and group conversations. - Audio and video meetings. - File sharing and collaboration. - Team and channel organization. - Integration with other Microsoft 365 applications. Applications: Teams is used in education and business to support distance learning, remote work, virtual meetings, and collaborative.
+                 
+                 9. Microsoft OneDrive OneDrive is Microsoft's cloud storage service. It allows users to save files online and access them from different devices. Main Features: - Storing files in the cloud. - Synchronizing files across devices. - Sharing documents with other users. - Accessing files from different locations. - Supporting backup and file recovery features. Applications: OneDrive is useful for storing documents, photos, and other files. It also facilitates file sharing and collaboration, especially when used with word, Excel, and PowerPoint.
+                 
+                10. Integration Between Microsoft 365 Applications One of the main advantages of Microsoft 365 is the integration between its applications. Users can combine different tools to complete tasks more efficiently. For example, Excel charts can be inserted into Word reports or PowerPoint presentations. OneDrive allows users to store and share their work, while Teams supports communication and collaboration. This integration creates a connected digital environment that improves productivity and information management.
+                
+                Conclusion 
+                Microsoft 365 provides a wide range of applications and services that support productivity, communication, data management, and collaboration. Each application has specific functions, but their integration makes the platform more powerful and useful. Microsoft 365 has become an important tool in modern education, business, and everyday professional activities.
+                
+\newpage
+\noindent\textbf{Microsoft Table :}
+\begin{table}[htbp]
+  \centering
+  \renewcommand{\arraystretch}{1.35}
+  \arrayrulecolor{wordBorder}
+  \begin{tabular}{| p{2.7cm} | p{2.6cm} | p{3.6cm} | p{3.6cm} |}
+    \hline
+    \rowcolor{wordNavy}
+    \textbf{\color{white}Application} & \textbf{\color{white}Category} & \textbf{\color{white}Main Features} & \textbf{\color{white}Common Uses} \\
+    \hline
+    Microsoft Word & Word Processing & Formatting, layout, tables, collaboration & Reports, papers, letters, resumes \\
+    \hline
+    \rowcolor{wordRowAlt}
+    Microsoft Excel & Spreadsheet & Formulas, sorting, charts, PivotTables & Accounting, budgets, statistics \\
+    \hline
+    Microsoft PowerPoint & Presentation & Slides, themes, animations & Education, meetings, conferences \\
+    \hline
+    \rowcolor{wordRowAlt}
+    Microsoft Outlook & Email and PIM & Emails, contacts, calendars & Communication, schedules \\
+    \hline
+    Microsoft OneNote & Note-Taking & Notebooks, sections, pages & Lessons, research, projects \\
+    \hline
+    \rowcolor{wordRowAlt}
+    Microsoft Access & Database Management & Databases, tables, queries, reports & Records, inventories, data \\
+    \hline
+    Microsoft Teams & Collaboration & Messaging, meetings, channels & Distance learning, teamwork \\
+    \hline
+    \rowcolor{wordRowAlt}
+    Microsoft OneDrive & Cloud Storage & Online storage, syncing, backup & Storing and sharing files \\
+    \hline
+  \end{tabular}
+  \caption{\color{wordNavy}\textbf{Microsoft table.}}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \fcolorbox{wordBorder}{white}{\includegraphics[scale=1.1]{PIC5.png}}
+  \caption{\color{wordNavy}\textbf{Microsoft 365.}}
+\end{figure}
+
+% 6. Git and GitHub
+\section{\color{wordNavy}Git and GitHub}
+\subsection{\color{wordGold}What is Git?}
+\paragraph{}
+Git is a free and open-source Distributed Version Control System (DVCS). It was created by Linus Torvalds in 2005. The main purpose of Git is to track changes made to files over time. Every time a student saves a version of their project in Git, it creates a commit (a snapshot of the project).
+
+If a mistake happens, Git allows the user to go back to an older working version easily. Because Git is distributed, every student keeps a full copy of the project on their own computer and can work even without an Internet connection.
+
+Figure 1: The three main areas in Git (Working Directory, Staging Area, and Repository).
+
+\subsubsection{\color{wordGold}What is GitHub?}
+GitHub is an online platform that hosts Git repositories on the Internet. While Git is the software installed on our computer, GitHub is the website where team members upload their files, share their work, and collaborate together.
+
+GitHub provides several helpful features :
+- Storing project files in public or private repositories;
+- A README.md file to present the project and list group members;
+- Viewing the history of all commits to see who added or modified each file;
+- Collaboration tools such as Branches, Issues, and Pull Requests.
+
+\subsubsection{\color{wordGold}Basic Git Commands}
+To work with Git and GitHub, use a small set of basic commands in the terminal or Git Bash:
+
+\begin{center}
+\renewcommand{\arraystretch}{1.35}
+\arrayrulecolor{wordBorder}
+\begin{tabular}{| p{3.8cm}| p{8.6cm} |}
+\hline
+\rowcolor{wordNavy}
+\textbf{\color{white}command} & \textbf{\color{white}Description} \\
+\hline
+\texttt{\color{wordNavy}git init} & Creates a new local Git repository \\
+\hline
+\rowcolor{wordRowAlt}
+\texttt{\color{wordNavy}git clone} & Downloads an existing repository \\
+\hline
+\texttt{\color{wordNavy}git status} & Shows modified and new files \\
+\hline
+\rowcolor{wordRowAlt}
+\texttt{\color{wordNavy}git add} & Prepares a file for commit \\
+\hline
+\texttt{\color{wordNavy}git commit} & Saves a snapshot of the changes \\
+\hline
+\rowcolor{wordRowAlt}
+\texttt{\color{wordNavy} git pull} & Downloads latest updates \\
+\hline
+\texttt{\color{wordNavy}git push} & Uploads local commits \\
+\hline
+\end{tabular}
+
+\vspace{4pt}
+{\small\color{wordNavy}\textbf{Table 3: Essential Git Commands.}}
+\end{center}
+
+\subsubsection{\color{wordGold}How We Use Git and and GitHub in This Project }
+In our TIC project, all group members work on one public GitHub repository. First, we create a README.md file containing our project title and the names of all group members. Then, each student pushes their own files (Word, Excel, PowerPoint, HTML/CSS, and the Notepad file with the Overleaf link) into the shared repository. This guarantees good organization and allows the professor to verify each student's contribution.
+
+\newpage
+\noindent\textbf{Comparison Table :}
+\begin{table}[htbp]
+  \centering
+  \renewcommand{\arraystretch}{1.35}
+  \begin{tabular}{| p{3.0cm} | p{4.7cm} | p{4.7cm} |}
+    \hline
+    \textbf{\color{wordNavy}Criteria} & \textbf{\color{wordNavy}Git} & \textbf{\color{wordNavy}GitHub} \\
+    \hline
+    Type & Version control software & Online hosting platform \\
+    \hline
+    \rowcolor{wordRowAlt}
+    Location & Installed locally & Hosted on the cloud \\
+    \hline
+    Internet Needed & No & Yes \\
+    \hline
+    \rowcolor{wordRowAlt}
+    Main Role & Track file versions & Host repositories \\
+    \hline
+  \end{tabular}
+  \caption{\color{wordNavy}\textbf{Main Differences between Git and GitHub.}}
+\end{table}
+
+
+
+\begin{figure}[htbp]
+  \centering
+  \fcolorbox{wordBorder}{white}{\includegraphics[scale=0.6]{PIC6.png}}
+  \caption{\color{wordNavy}\textbf{Git and GitHub.}}
+\end{figure}
+
+% 7. Conclusion
+\section{\color{wordNavy}Conclusion}
+\paragraph{}
+{\color{wordSlate}
+In conclusion, Information and Communication Technologies (TIC) are now an essential part of university studies and professional life. In this report, we presented Google Services and Microsoft Tools for daily work, Git and GitHub for sharing and tracking projects, LaTeX for structured reports, HTML/CSS for web pages, and Excel for data analysis. This project taught us that each tool has its own role, and that using them together makes our work more organized and efficient. It also improved our technical skills and teamwork, which will be useful in our future studies and careers.
+}
+
+\end{document}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
